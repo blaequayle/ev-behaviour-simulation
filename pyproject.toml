@@ -9,7 +9,7 @@ dependencies = [
     "nbformat>=5.10.4",
     "pandas>=2.3.3",
     "plotly>=6.4.0",
-    "pytest>=9.0.1",
+    "pytest>=9.0.3",
     "ruff>=0.14.5",
     "streamlit>=1.51.0",
 ]
